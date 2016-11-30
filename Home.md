@@ -77,7 +77,11 @@ Cabotage can be integrated into your existing graphQL server in four steps.
 Cabotage provides a very simple client side library to make and subscribe to your graphQL API.
 
 ```
-    subscribe('www.cabotage.io/graphql', '{ getMessage(id: 0) { content} }', null, function (data) {
-      console.log(data);
-    });
+    subscribe('www.cabotage.io/graphql', 
+      '{ getMessage(id: 0) { content} }', 
+      null, 
+      function (data) {
+        console.log(data);
+      }
+    );
 ```
