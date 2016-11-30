@@ -7,7 +7,7 @@ Cabotage can be integrated into your existing graphQL server in four steps.
 
 1. Pass the schema as a string into parseSchema
 
-    parseSchema('
+`    parseSchema('
       input MessageInput {
         content: String
         author: String
@@ -25,21 +25,23 @@ Cabotage can be integrated into your existing graphQL server in four steps.
         updateMessage(id: ID!, input: MessageInput): Message
       }
     ');
+`
 
 2. Register all Object types with registerType
 
-    class Message {
+`    class Message {
       constructor(id, {content, author}) {
         this.id = id;
         this.content = content;
         this.author = author;
       }
     }
-    registerType(Message, 'id', 'author');`
+    registerType(Message, 'id', 'author');
+`
 
 3. Register all resolver functions with registerResolver
 
-    function getMessage({id}) {
+`    function getMessage({id}) {
       if (!fakeDatabase[id]) {
         throw new Error('no message exists with id ' + id);
       }
@@ -58,16 +60,19 @@ Cabotage can be integrated into your existing graphQL server in four steps.
       fakeDatabase[id] = input;
       return new Message(id, input);
     }
-    registerResolver(getMessage, createMessage, updateMessage);`
+    registerResolver(getMessage, createMessage, updateMessage);
+`
 
 4. Call getRoot to retrieve the root object
 
-    var root = getRoot();
+`    var root = getRoot();
+`
 
 ## Client Side Usage
 
 Cabotage provides a very simple client side library to make and subscribe to your graphQL API.
 
-    subscribe('www.cabotage.io/graphql', '{ getMessage(id: 0) { content} }', null, function (data) {
+`    subscribe('www.cabotage.io/graphql', '{ getMessage(id: 0) { content} }', null, function (data) {
       console.log(data);
-    });`
+    });
+`
