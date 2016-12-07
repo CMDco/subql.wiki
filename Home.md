@@ -1,9 +1,9 @@
-# What is Cabotage?
-GraphQL is a useful tool to reduce complications in your web API. Much like RESTful APIs, GraphQL APIs works with HTTP to provide an interface to capture or modify data. However, with these api design patterns, there is no easy way to support real time data. Cabotage simplifies this process by providing an easy to use library to wrap around your existing GraphQL APIs. Client side applications can subscribe to queries and will receive updates to data changes in real time. 
+# What is SubQL?
+GraphQL is a useful tool to reduce complications in your web API. Much like RESTful APIs, GraphQL APIs works with HTTP to provide an interface to capture or modify data. However, with these api design patterns, there is no easy way to support real time data. SubQL simplifies this process by providing an easy to use library to wrap around your existing GraphQL APIs. Client side applications can subscribe to queries and will receive updates to data changes in real time. 
 
-# How to use Cabotage?
+# How to use SubQL?
 ## Server Side Usage
-Cabotage can be integrated into your existing graphQL server in four steps.
+SubQL can be integrated into your existing graphQL server in four steps.
 
 1. Pass the schema as a string into parseSchema
 
@@ -74,10 +74,10 @@ Cabotage can be integrated into your existing graphQL server in four steps.
 
 ## Client Side Usage
 
-Cabotage provides a very simple client side library to make and subscribe to your graphQL API.
+SubQL provides a very simple client side library to make and subscribe to your graphQL API.
 
 ```
-    subscribe('www.cabotage.io/graphql', 
+    subscribe('www.subql.io/graphql', 
       '{ getMessage(id: 0) { content} }', 
       null, 
       function (data) {
