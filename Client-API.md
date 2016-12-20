@@ -1,0 +1,3 @@
+## subscribe(uri: String, query: String, variables: String, callback: Function)
+
+This is the function used to subscribe to your subQL/graphQL endpoint residing at **uri**. It subscribes the calling client to subQL with the query passed in. The query should not contain any other operations(eg. Mutations). Every time an update is sent back to the client, the updated data will be passed into the callback function provided with the following format: **{ data: <query results/ updated data>, errors: <errors if any>}**
