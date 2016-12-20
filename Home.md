@@ -1,5 +1,5 @@
 # What is SubQL?
-GraphQL is a useful tool to reduce complications in your web API. Much like RESTful APIs, GraphQL APIs works with HTTP to provide an interface to capture or modify data. However, with these api design patterns, there is no easy way to support real time data. SubQL simplifies this process by providing an easy to use library to wrap around your existing GraphQL APIs. Client side applications can subscribe to queries and will receive updates to data changes in real time. 
+GraphQL is a useful tool to reduce complications in your web API. Much like RESTful APIs, GraphQL APIs works with HTTP as an interface to capture or modify data by providing an application layer data querying system. However, with these API design patterns, there is no easy way to support real time data. SubQL simplifies this process by providing an easy to use library to wrap around your existing GraphQL APIs and enables streaming data from your API using Socket.IO Websockets. Client side applications can subscribe to GraphQL queries and will receive updates to data changes in real time. 
 
 # How to use SubQL?
 ## Server Side Usage
