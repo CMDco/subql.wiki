@@ -5,7 +5,7 @@ GraphQL is a useful tool to reduce complications in your web API. Much like REST
 ## Server Side Usage
 SubQL can be integrated into your existing graphQL server in four steps.
 
-1. Pass the schema as a string into parseSchema
+1) Pass the schema as a string into parseSchema
 
 ```
     parseSchema('
@@ -28,7 +28,7 @@ SubQL can be integrated into your existing graphQL server in four steps.
     ');
 ```
 
-2. Register all Object types with registerType
+2) Register all Object types with registerType
 
 ```
     class Message {
@@ -41,7 +41,7 @@ SubQL can be integrated into your existing graphQL server in four steps.
     registerType(Message, 'id', 'author');
 ```
 
-3. Register all resolver functions with registerResolver
+3) Register all resolver functions with registerResolver
 
 ```
     function getMessage({id}) {
@@ -66,7 +66,7 @@ SubQL can be integrated into your existing graphQL server in four steps.
     registerResolver(getMessage, createMessage, updateMessage);
 ```
 
-4. Call getRoot to retrieve the root object
+4) Call getRoot to retrieve the root object
 
 ```
     var root = getRoot();
